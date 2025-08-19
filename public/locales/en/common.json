@@ -1,0 +1,25 @@
+{
+  "welcome": "Welcome",
+  "generate_excuse": "Generate Excuse",
+  "favorites": "Favorites",
+  "history": "History",
+  "predicted": "Predicted Excuses",
+  "upload_proof": "Upload Proof",
+  "admin_review": "Admin Review",
+  "notifications": "Notifications",
+  "theme_toggle": "Toggle theme",
+  "apology_mode": "Apology Mode",
+  "scenario": "Scenario",
+  "tone": "Tone",
+  "submit": "Submit"
+  , "compose": "Compose"
+  , "templates": "Templates"
+  , "simulator": "Simulator"
+  , "apology": "Apology"
+  , "emergency": "Emergency"
+  , "scheduled": "Scheduled"
+  , "sign_in": "Sign in"
+  , "Sign out": "Sign out"
+  , "profile": "Profile"
+  , "Edit profile": "Edit profile"
+}

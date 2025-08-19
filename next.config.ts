@@ -1,7 +1,15 @@
-import type { NextConfig } from "next";
-
-const nextConfig: NextConfig = {
-  /* config options here */
+export {};
+/** @type {import('next').NextConfig} */
+module.exports = {
+  reactStrictMode: true,
+  images: {
+    domains: ["localhost", "images.unsplash.com"]
+  }
 };
 
-export default nextConfig;
+const { i18n } = require('./next-i18next.config');
+
+module.exports = {
+  i18n,
+  reactStrictMode: true
+};

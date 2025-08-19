@@ -1,0 +1,25 @@
+{
+  "welcome": "Bienvenido",
+  "generate_excuse": "Generar Excusa",
+  "favorites": "Favoritos",
+  "history": "Historial",
+  "predicted": "Excusas Predecidas",
+  "upload_proof": "Subir Prueba",
+  "admin_review": "Revisión Admin",
+  "notifications": "Notificaciones",
+  "theme_toggle": "Cambiar tema",
+  "apology_mode": "Modo disculpa",
+  "scenario": "Escenario",
+  "tone": "Tono",
+  "submit": "Enviar"
+  , "compose": "Componer"
+  , "templates": "Plantillas"
+  , "simulator": "Simulador"
+  , "apology": "Disculpa"
+  , "emergency": "Emergencia"
+  , "scheduled": "Programado"
+  , "sign_in": "Iniciar sesión"
+  , "sign_out": "Cerrar sesión"
+  , "profile": "Perfil"
+  , "edit_profile": "Editar perfil"
+}
