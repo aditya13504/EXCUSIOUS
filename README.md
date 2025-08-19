@@ -4,6 +4,8 @@ A demo-ready Next.js application for generating short, reusable "excuse" message
 
 The project demonstrates a full-stack flow including user auth, generation (AI placeholders), template management, scheduling, in-app notifications, and Twilio SMS/voice delivery. It's intentionally demo-first and contains safe default behaviors (many external actions are demo-only until you configure credentials).
 
+# vercel link: https://excusious.vercel.app/
+
 Table of contents
 - Project summary
 - Quick start
