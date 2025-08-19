@@ -70,6 +70,14 @@ Populate `.env.local` (use `.env.example` as a guide). Key variables used in the
 - NEXT_PUBLIC_SUPABASE_URL - Supabase client URL
 - NEXT_PUBLIC_SUPABASE_ANON_KEY - Public Supabase anon key (client)
 - SUPABASE_SERVICE_ROLE_KEY - Server-side service role key (keep secret)
+- SUPABASE_DB_URL - Supabase client URL
+- GEMINI_API_KEY= GEMINI api key
+- HF_API_KEY= HF api key
+- ADMIN_UIDS= id from which you can approve the schedules and generated proofs
+- CLEANUP_DAYS= your choice number
+- NEXT_PUBLIC_APP_NAME="EXCUSIOUS"
+- RANKING_USE_AI=1
+- LOCATIONIQ_KEY= api key
 - TWILIO_ACCOUNT_SID - (optional) Twilio SID
 - TWILIO_AUTH_TOKEN - (optional) Twilio auth token
 - TWILIO_FROM_SMS - Twilio number used for SMS (E.164)
